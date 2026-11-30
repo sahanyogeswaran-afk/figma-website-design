@@ -1,14 +1,23 @@
-echo "# webdev-16728501-shahan-yogeshwaran" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/University-studeents/webdev-16728501-shahan-yogeshwaran.git
-git push -u origin main
-# Fttps:/igma Website Design
 
-This repository contains my website UI/UX design created using Figma. The design demonstrates the website layout, visual appearance, navigation and user experience.
+# Web Development – 16728501 – Shahan Yogeshwaran
 
-## Website Design
+This repository contains the research, planning and UI/UX designs developed for my web development project using Figma.
 
-[View My Figma Website Design](h/www.figma.com/design/nLL4HNpZT1sQni6Tq8ejjo/Untitled?t=tFyltjLj6g7VxkRY-0)
+## 1. Website UI/UX Design
+
+The website design demonstrates the proposed website layout, visual appearance, navigation and user experience.
+
+[View Figma Website Design](https://www.figma.com/design/nLL4HNpZT1sQni6Tq8ejjo/Untitled?t=tFyltjLj6g7VxkRY-0)
+
+## 2. Research Map
+
+The research map presents the research, initial ideas and planning behind the website development project.
+
+[View Figma Research Map](https://www.figma.com/design/ROOKdSqAT59daWPMHxiXKM/Untitled?t=tFyltjLj6g7VxkRY-0)
+
+## Design Tool
+
+- Figma
+
+
+
